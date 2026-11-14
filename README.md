@@ -1,6 +1,6 @@
 # Daljeet Saran
 
-Founder and Chief Growth Officer at **[Motif Platforms](https://github.com/motifplatforms)**. Ex-BCG Partner. I build
+Founder and Principal of **[Motif Platforms](https://github.com/motifplatforms)**. Ex-BCG Partner. I build
 the exercises, graders and benchmarks that show whether AI agents can do real knowledge work: the decks, memos and
 models a client actually opens. I write most of the code myself.
 
@@ -28,6 +28,13 @@ Client and internal work stays in private repos. The green squares are real work
 - I build with AI agents as collaborators: I write the spec, the agent drafts, I review and ship.
 - Evaluation first. If you can't grade it, you can't improve it.
 - Grade the artifact the client opens, never only the chat.
+
+## Working with Motif
+
+If you are weighing evaluation or agent work for your team, the client side is here:
+
+- [Case studies](https://www.motifplatforms.com/clientimpact), including an [AI model evaluation framework](https://www.motifplatforms.com/clientimpact#ai-model-evaluation-framework) and [model refinement for a frontier AI lab](https://www.motifplatforms.com/clientimpact#frontier-ai-lab-model-refinement)
+- [Start a conversation](https://www.motifplatforms.com/contact-us)
 
 ## Writing
 
