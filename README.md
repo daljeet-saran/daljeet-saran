@@ -25,9 +25,9 @@ Client and internal work stays in private repos. The green squares are real work
 
 ## How I work
 
+- I build with AI agents as collaborators: I write the spec, the agent drafts, I review and ship.
 - Evaluation first. If you can't grade it, you can't improve it.
 - Grade the artifact the client opens, never only the chat.
-- I build with AI agents as collaborators: I write the spec, the agent drafts, I review and ship.
 
 ## Writing
 
