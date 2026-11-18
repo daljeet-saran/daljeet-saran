@@ -2,7 +2,7 @@
 
 Founder and Principal of **[Motif Platforms](https://github.com/motifplatforms)**. Ex-BCG Partner. I build
 the exercises, graders and benchmarks that show whether AI agents can do real knowledge work: the decks, memos and
-models a client actually opens. I write most of the code myself.
+models that a client actually opens. I write most of the code myself.
 
 ## Open source
 
