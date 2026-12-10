@@ -25,9 +25,10 @@ How it is designed, run and measured, including the failures: **[Agents that do 
 | [**mosaic-benchmarks**](https://github.com/motifplatforms/mosaic-benchmarks) | Headline results from Mosaic, our benchmark of agents on real business deliverables. First wave: 55 PowerPoint runs across three Claude models |
 | [**agents-that-do-real-work**](https://github.com/motifplatforms/agents-that-do-real-work) | Instruction contract, handoff request, run receipt, check layers and autonomy ladder for running agents in production |
 | [**teaching-machines-to-do-real-work**](https://github.com/motifplatforms/teaching-machines-to-do-real-work) | Checklists and whiteboards for exercise design, grader audits and expert review in agent post-training |
+| [**motif-skills**](https://github.com/motifplatforms/motif-skills) | 19 consulting skills for Claude and ChatGPT: writing standard and AI-writing detector, deliverable QA and grader, due diligence, valuation, modeling, GTM, strategy. Installs as a Claude plugin |
 | [**motif-company-360view**](https://github.com/motifplatforms/motif-company-360view) | Skills for 360-degree company research, in Claude and ChatGPT versions |
 
-Next up: an agent ops kit for running Claude and ChatGPT side by side in Slack, a public library of Motif skills, and a back-office pattern template.
+Next up: an agent ops kit for running Claude and ChatGPT side by side in Slack, a frontier labs hiring and research map, and a back-office pattern template.
 
 ## What I'm building
 
