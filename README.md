@@ -54,6 +54,7 @@ Client and internal work stays in private repos. The green squares are real work
 
 If you're weighing agent, evaluation or AI operations work for your team:
 
+- [Two ways to start](https://www.motifplatforms.com/agents?utm_source=github&utm_medium=profile&utm_campaign=daljeet): a 4-week agent operations setup or a 3-week evaluation sprint
 - [Book a 30-minute call](https://calendly.com/daljeet-saran?utm_source=github&utm_medium=profile&utm_campaign=daljeet)
 - [Case studies](https://www.motifplatforms.com/clientimpact?utm_source=github&utm_medium=profile&utm_campaign=daljeet), including an [AI model evaluation framework](https://www.motifplatforms.com/clientimpact#ai-model-evaluation-framework) and [model refinement for a frontier AI lab](https://www.motifplatforms.com/clientimpact#frontier-ai-lab-model-refinement)
 - Email [dsaran@motifplatforms.com](mailto:dsaran@motifplatforms.com?subject=Found%20you%20on%20GitHub)
